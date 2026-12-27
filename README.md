@@ -1,2 +1,2 @@
-<img width="965" height="1600" alt="WhatsApp Image 2026-12-27 at 04 00 20" src="https://github.com/user-attachments/assets/035691ea-571d-404f-b8eb-619c8c432426" />
+<img width="768" height="1273" alt="httpssgrdacaa-enfermeria msp gob ec" src="https://github.com/user-attachments/assets/dd87260a-6dfa-49ef-970f-75dac642ee88" />
 
